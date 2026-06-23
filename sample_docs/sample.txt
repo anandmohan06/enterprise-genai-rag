@@ -1,0 +1,3 @@
+John works for Mercedes-Benz.
+John lives in Dallas.
+John works as an IT Solution Architect.

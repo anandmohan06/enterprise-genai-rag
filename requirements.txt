@@ -1,0 +1,16 @@
+chromadb
+sentence-transformers
+langchain-text-splitters
+google-genai
+python-dotenv
+pandas
+openpyxl
+pypdf
+numpy
+python-dotenv
+pdfplumber
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
